@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valence · Command center</title><link rel="stylesheet" href="/center.css"><script src="/center.js" defer></script></head>
+<body><aside id="sidebar" aria-label="Valence navigation">
+<header class="brand"><span class="brand-mark" aria-hidden="true">V</span><div>Valence<small>Local intelligence</small></div></header>
+<button id="currentChat" class="current-chat">+ New conversation</button><nav id="conversations" aria-label="Conversations"></nav>
+<button id="locations">Read-only locations</button><div class="side-section"><h3>Recent work</h3><div id="jobs" aria-label="Recent jobs"></div><button id="wake">Continue queued work</button></div>
+<p class="side-note">Stored locally. Each conversation has its own context.</p>
+</aside><main><header class="topbar"><div class="top-title"><button id="toggleSidebar" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Show navigation">☰</button><div>Conversation <small id="context"></small></div></div><small id="status" role="status">Connecting</small></header>
+<section id="thread" aria-label="Conversation" aria-live="polite"></section>
+<footer><div id="error" role="alert"></div>
+<div class="row" id="quick"><button>What can you do?</button><button>What is 8 plus 12?</button><button>Analyze 3, 5, 9</button></div>
+<form id="ask"><textarea id="prompt" rows="2" maxlength="5000" aria-label="Your goal" placeholder="Ask a question or describe something you want done…" required></textarea>
+<div id="chatLocation" class="chat-location" hidden>
+<div class="chat-location-actions">
+<button id="locationMenu" type="button" aria-expanded="false" aria-controls="locationChoices">+ Local file or folder</button>
+<select id="projectAction" aria-label="Local project review" hidden>
+<option value="">Project review...</option>
+<option value="summarize document">Summarize manual</option>
+<option value="look up ">Look up text</option>
+<option value="extract ">Extract field</option>
+<option value="review repository LICENSE README.md package.json main.py">Review Git files</option>
+
+
+<option value="change LIMIT from 6 to 13 and check LIMIT equals 13">Test constants patch</option>
+
+<option value="study sales.csv prices.csv join sku as text many-to-one sum units * price by region">Study named files</option>
+
+</select>
+<button id="constantsBegin" type="button" hidden>Review a constants change</button>
+<details id="copyHistory" hidden><summary>Verified working copy</summary>
+<input id="copyReceipt" aria-label="Exact working copy receipt ID" placeholder="64-character receipt ID" spellcheck="false" autocomplete="off">
+<button type="button" id="reopenCopy">Reopen and verify</button>
+<button type="button" id="withdrawCopy">Withdraw working copy</button></details>
+<div id="locationChip" class="location-chip" hidden><span id="locationLabel"></span><button id="locationRemove" type="button" aria-label="Remove selected local item">Remove</button></div>
+</div>
+<div id="locationChoices" class="location-choices" hidden>
+<button id="locationFile" type="button">Choose file</button><button id="locationFolder" type="button">Choose folder</button><button id="locationCancel" type="button">Cancel</button>
+</div>
+<div id="memberControls" class="chat-location-actions" hidden><button id="memberAdd" type="button">+ Choose files in folder</button><button id="guidedBegin" type="button" hidden>Use selected files</button><details id="savedControls"><summary>Saved synthetic review</summary>
+<input id="savedArtifact" aria-label="Exact synthetic artifact ID" placeholder="64-character artifact ID" autocomplete="off" spellcheck="false">
+<button type="button" id="viewSaved">View saved result</button></details><div id="memberChips" class="chat-location-actions" aria-label="Selected local members"></div></div><small id="memberHelp"></small><small id="memberNotice" role="status"></small><small id="locationNotice" role="status"></small></div>
+<div class="composer-actions"><label class="model-label">Project <select id="workspace"></select></label><select id="mode" aria-label="Interaction mode"><option>Ask</option><option>Plan</option><option>Ideas</option><option>Run</option></select>
+<label class="model-label">Model <select id="model" aria-label="Local computation"><option value="CPU">CPU tools</option></select></label>
+<span class="composer-spacer"></span><button id="send" class="primary" type="submit">Send ↑</button></div></form>
+<div class="composer-help"><button type="button" id="discover">What can I ask?</button><small id="modelStatus" role="status"></small></div><small id="modeHelp">Ask naturally. Work starts only after you review a plan.</small>
+<details class="examples"><summary>Examples &amp; starting points</summary><div class="row presets"><label>Workflow <select id="workflow"><option value="">Choose a starting point</option>
+<optgroup label="Local tasks"><option>Reasoning review</option><option>Budget review</option><option>System review</option><option>Analyze 12, 18, 19.5, 22, 39</option></optgroup></select></label><small id="hint"></small></div></details>
+<details><summary>Budget &amp; scheduling</summary><div class="row">
+<label>Seconds<input id="seconds" type="number" min="15" max="3600" value="180"></label>
+<label>Schedule<select id="priority"><option value="80">Foreground</option><option value="10">Background</option></select></label>
+</div>
+<p>Choose approved local files or folders. Supported CPU work uses typed inputs, explicit review and verified local outputs. Model and specialist runtime features are not enabled in this release.</p></details></footer></main>
+<dialog><button id="close">Close ×</button><h2 id="title"></h2><section id="view"></section></dialog></body></html>

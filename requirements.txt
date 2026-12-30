@@ -1,0 +1,2 @@
+# Normal public Command Center: Python 3.14 standard library only (Tkinter/SQLite FTS5).
+# Optional inactive source modules may use separately licensed packages; not installed by default.

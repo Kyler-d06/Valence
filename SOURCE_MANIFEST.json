@@ -1,0 +1,938 @@
+{
+  "schema": "valence-public-source-manifest/1",
+  "distribution": "local-only source",
+  "license": "AGPL-3.0-only",
+  "manifest_excludes_self": true,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 350,
+      "sha256": "83593c00117dd9593b2ab41c41a10bc411aee31a10da3d2c57c70dd6f44324ba"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/__init__.py",
+      "bytes": 38,
+      "sha256": "da298f2e9d3365426413d9b4ee0dd765587c60c5d886cc8eab13007e14d3cee3"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/check.mjs",
+      "bytes": 1200,
+      "sha256": "1343981665bef0a676d36855b79689b34c910fec54634f2c6d221d7686a147e7"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/checked_gate.mjs",
+      "bytes": 5922,
+      "sha256": "852099d8d37fadc06df030b8d3bef49cbba9533d0b4a1b62270ad97e410a5252"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/contracts.py",
+      "bytes": 1927,
+      "sha256": "25674fda16bb6d45bb2b958e8119e0f3b7f40f690ed6a2f75d60b7a0828ea1f3"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/diagnostics.py",
+      "bytes": 747,
+      "sha256": "dc1d3e10ed0b41927e28bd60e07d21aa5f2d292054747efcf92c8ca8c11cb768"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/evolution.py",
+      "bytes": 3275,
+      "sha256": "9b92af28bed02e7cc7e6e9f9aba2da1f16c808047f3086331fb6f27516c6e379"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/factory.py",
+      "bytes": 4671,
+      "sha256": "db95e6fee3eef03f1400c7cc9f4d853636b79acfbf78e145d3e797616e39f5a5"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/ideation.py",
+      "bytes": 4419,
+      "sha256": "0b42e4fba90a5c5a22f38c2811fb7448ffce44f9e1acaf0b8a628020c55f4892"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/knowledge.py",
+      "bytes": 4131,
+      "sha256": "7d200d4d2dbc7c73246f18d3bf7af6b2e3cee8813bc03f8935ac4e00d620419f"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/models.py",
+      "bytes": 3086,
+      "sha256": "1cfec574e5c71b083424c4a590298671ddf0f73019f06a88e1b4fb744f91300f"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/native.mjs",
+      "bytes": 2220,
+      "sha256": "1020e4df0e5f0753e5e73fa23122682dd9e6dba09817d5ad8fb09985ec401adf"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/paired.py",
+      "bytes": 4208,
+      "sha256": "e9a759d443cfca91cfc71e14f86b198adf5fc9f5f5846b31673be9a14a27fa6a"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/planning.py",
+      "bytes": 3178,
+      "sha256": "4bbc276e96114c54eb59862d5999e14d7463dea93e9300d20218c4f83213d33f"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/pycheck.py",
+      "bytes": 1985,
+      "sha256": "d2a8b5fa902d66bf4abb02110e61ee1adff35e779a3fd7d7c6e57845c0768936"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/record_tools.py",
+      "bytes": 13222,
+      "sha256": "7286db7374508fb0e5bdba8c5b7c25f01ae17c7fc548df85177d3d1223c29db1"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/record_tools_v2.py",
+      "bytes": 5150,
+      "sha256": "5f0cee0e056c9145a02a9e08510f04e45d7de79c0bb971d3222348ebcde3c016"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/repair.py",
+      "bytes": 5651,
+      "sha256": "7c883966b794e5abfadaff8825af8ca524ccdd261d4ae5faaa0ed7c03e98f9b2"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/snapshot.py",
+      "bytes": 3179,
+      "sha256": "6ea6b2346fc5759befc7bc754a7ecc0bb1a5bf7b4f0ada03f39290e17c6219de"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/sort_lowering.py",
+      "bytes": 3131,
+      "sha256": "6146fad8c07e6ee7847bc8793bb3c3037ba32b42600da54bfbd547c435da1597"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/studio.py",
+      "bytes": 9678,
+      "sha256": "7a68cda08d355c5ebae4a3e0be47d058e047bfd3ff4e9ddc481d87f863ccff46"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/witness.mjs",
+      "bytes": 209,
+      "sha256": "b86defce224a8f55ba723261b626c0ea4707a76729bb6f4378bbef07794ead8e"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/coding/workshop.py",
+      "bytes": 6638,
+      "sha256": "90b363add4f5a9734c84aa171828b3eb1098f1196bec5a64d1ea28b79b2f4db6"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/compiler_repair.py",
+      "bytes": 2923,
+      "sha256": "9e5e6a0775ca7378120a78bb9e3444e5f9744fda6b36e003f5721a71fd986ffe"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/estimate_tool.py",
+      "bytes": 5910,
+      "sha256": "f37aa48801fa06e091eec2f8f14992a8fab857bb4bcbf04a05a412641202aea1"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/expression_search.py",
+      "bytes": 2475,
+      "sha256": "df15c7490cfc718f8485ba1b396aae64e9882e7a0846405782088b69111271a1"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/feature_records.py",
+      "bytes": 2392,
+      "sha256": "2a85c7faf71dbeff7ab11fe3401529ac6d1d94779e68f54e24d62ccae644d649"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/impact_index.py",
+      "bytes": 13075,
+      "sha256": "d5326b3b1f43c8e87e8e2a624f0229f3149310b5f27459084bfd977a243fcae2"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/public_requirements.py",
+      "bytes": 4328,
+      "sha256": "7e61df3d1b8f970ab7884ad7c4bdd1ceb416b69c347ffa7aed8901e0788a8478"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/record_changes.py",
+      "bytes": 6293,
+      "sha256": "c7bf39a5385aaeffb38bfe12e92a3f659fe32b21bf555f37bc0a63acfe291d47"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/record_tool_v2.py",
+      "bytes": 5810,
+      "sha256": "387234e582ece5838f21a169bef4e4f6796d5eb4553da4c588c23ae8017303f5"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/record_worksheet.py",
+      "bytes": 3486,
+      "sha256": "52ab4d8f405f790ac241f6915392a0540b20ec8fe785565cf358acb9321847f1"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/repository.py",
+      "bytes": 10140,
+      "sha256": "cc5628061fd526cc072a75be3f0a3e808a51c194e0ee44dd70dd1fdeaee58977"
+    },
+    {
+      "path": "Agent Harnesses/RSI Harnesses/Coding/time_budget.py",
+      "bytes": 1960,
+      "sha256": "920348e4fe68511251633cefb7745bb2459c617dd85ff1ca9074a5bd66813743"
+    },
+    {
+      "path": "Capabilities/budget_planner.py",
+      "bytes": 2309,
+      "sha256": "5d778f1589c60e926c5a389da21b337480519d76e953133f261d517810e86a83"
+    },
+    {
+      "path": "Capabilities/buffer_reporting.py",
+      "bytes": 2783,
+      "sha256": "f1a60ccb7d985367a5936c7a1c6ce859b02e70a46242d0231a28da85e521c8b0"
+    },
+    {
+      "path": "Capabilities/buffer_reuse_trial.py",
+      "bytes": 3545,
+      "sha256": "288d6e305610f8e085484a1b430b1fa328bb3f2c672e63ac0863ed64aaa6a65b"
+    },
+    {
+      "path": "Capabilities/compiler_audit.py",
+      "bytes": 1652,
+      "sha256": "42a0cadbf185c85b066a4f42c844f3e64cb52b030e6e22d37f7de712af27c59e"
+    },
+    {
+      "path": "Capabilities/estimate_oracle.py",
+      "bytes": 1481,
+      "sha256": "8474d68494ef96ef55069848959cc13ab1bedd8867e115b5af99a01b4bb46693"
+    },
+    {
+      "path": "Capabilities/exact_reasoning.py",
+      "bytes": 10256,
+      "sha256": "3128a91d9dbb7caf493176f742acbd7956aec3711fd365ac9ffb490377137811"
+    },
+    {
+      "path": "Capabilities/feature_record_referee.py",
+      "bytes": 3429,
+      "sha256": "29a85805444924101fc38e281f9c871ff88989b8cdf1299271792e265cdec042"
+    },
+    {
+      "path": "Capabilities/integer_contract.py",
+      "bytes": 3348,
+      "sha256": "843fe11c997d0460d36861e44fa63148a5e6710b4b8ad523f20290d9a0144e48"
+    },
+    {
+      "path": "Capabilities/manifest_referee.py",
+      "bytes": 4912,
+      "sha256": "31fa2be3b446d819a6b00a5eff5ae06a54a4991b6792f24732a113bdefb161e0"
+    },
+    {
+      "path": "Capabilities/manifest_review.py",
+      "bytes": 9221,
+      "sha256": "bf4e8aeac542408eab06198da1bc080be232487a4a7c82aac0ace8f5e619ca91"
+    },
+    {
+      "path": "Capabilities/note_lookup.py",
+      "bytes": 2154,
+      "sha256": "07ed0c4811f821e6fd984d1ac88d2f6666181ad88b0ec4666e2dd59e97e53680"
+    },
+    {
+      "path": "Capabilities/operations_twin.py",
+      "bytes": 2098,
+      "sha256": "91c8feb933dbc1fb8ed4d161a151952742d21bf0412a1d0f354f90e4d39146f9"
+    },
+    {
+      "path": "Capabilities/reachability_trial.py",
+      "bytes": 4924,
+      "sha256": "56bca11d180dc60e388a22ece8cc5610463f42d5afbeeaca31ea0d873e3ce9e5"
+    },
+    {
+      "path": "Capabilities/record_referee.py",
+      "bytes": 4301,
+      "sha256": "62c6ec79f3c266a54a1dd2cb9a06bcf722522035ed8fe8b5972321fe9cf7a796"
+    },
+    {
+      "path": "Capabilities/registry.py",
+      "bytes": 3630,
+      "sha256": "c83e03b29277f06f27c933078ae3c0513467ac96e5147cce06040efb6546f98d"
+    },
+    {
+      "path": "Capabilities/repository_audit.py",
+      "bytes": 9677,
+      "sha256": "ac8609c3c6f92dd91221a9352b2fe25f57e02f2f68e788f542ae9cb85803b020"
+    },
+    {
+      "path": "Capabilities/research_intake.py",
+      "bytes": 342,
+      "sha256": "a076883927f988e19660b22706d55fb6f3e4a0e6837830c843456a6a106487f6"
+    },
+    {
+      "path": "Capabilities/research_progress.py",
+      "bytes": 6891,
+      "sha256": "c5c213eea2158d5886a7f3567c535816e3c0048175cd1f58c4207259012aa02c"
+    },
+    {
+      "path": "Capabilities/reviewed_methods.py",
+      "bytes": 2158,
+      "sha256": "34ee86279487db2165131c42bae1ed06464bb3332511e856942bdb92a514ee68"
+    },
+    {
+      "path": "Capabilities/table_steps.py",
+      "bytes": 3196,
+      "sha256": "8d68abeda51772988815c4c7bf82b5e70449f49b9066c83bd300b6eef39ab698"
+    },
+    {
+      "path": "Goal Engine/capability_goal.py",
+      "bytes": 15649,
+      "sha256": "096ef39cf39b193a7585dcdfec787e00c7086a36cb00c0e1bdf62a31f8cc0d9b"
+    },
+    {
+      "path": "Goal Engine/discovery_export.py",
+      "bytes": 5870,
+      "sha256": "c5ad052afac1ba00a52fef5c0e7fc1770e34aff33ef9c41169fce8a780f5e4b2"
+    },
+    {
+      "path": "Goal Engine/experimental_design.py",
+      "bytes": 7018,
+      "sha256": "984ac821a3df443a26fd5bbd36bb3e321f94646237329886d8cbf4804418913b"
+    },
+    {
+      "path": "Goal Engine/goal_engine.py",
+      "bytes": 13545,
+      "sha256": "a30df13e4174e6470e51a5ea6f9a56a7d15382c23dc14b2dd50c49f104d11315"
+    },
+    {
+      "path": "Goal Engine/intent_runtime.py",
+      "bytes": 4829,
+      "sha256": "665a986fdad53e493f47a4057c515ae4f127039bcfb8c17d49163e1ef5dace52"
+    },
+    {
+      "path": "Goal Engine/maintenance_design.py",
+      "bytes": 1045,
+      "sha256": "874c8273f1b7bd4986c79a3f27136846dda51735bf370208449d12b05bb67404"
+    },
+    {
+      "path": "Goal Engine/operations_goal.py",
+      "bytes": 1272,
+      "sha256": "293fffa3f6b148d04a548fa34e1203ca8ae1bf6691225d523d36510f4f342ddb"
+    },
+    {
+      "path": "Goal Engine/progress_export.py",
+      "bytes": 3732,
+      "sha256": "595aaa23f3d34e53006047b6bfc83168cfd7cc058336b7da16655ae5494c54f4"
+    },
+    {
+      "path": "Goal Engine/residual_design.py",
+      "bytes": 2929,
+      "sha256": "ee12d3cc38afffed0b4b0dd3b40cca03647309e9c3e66c25e4afdf5699c1eeac"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1228,
+      "sha256": "6c8fdccf4c3cc97fca5b51ce560c4e66fe36956ce9fc4d0749a66586b7648517"
+    },
+    {
+      "path": "PUBLIC_API.md",
+      "bytes": 4090,
+      "sha256": "c1073dd60c8edba5a1339918dc28181ac46f9f1d2f8b3f12c5e1fdda3344ddf2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6402,
+      "sha256": "106314ad12ec598477903249c328be6a837654da05475497ba445359cdb0fe03"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 188,
+      "sha256": "6c2d1f71a631bcf9ada17a85be42151c42d8104baee7cb807daeab7c0bb93b82"
+    },
+    {
+      "path": "Reward Engine/capability_catalog.py",
+      "bytes": 16069,
+      "sha256": "32514bb92ce9fdf1b2adf412b8cbc812f64f78088ff4d53d5ce78a8c9ee27368"
+    },
+    {
+      "path": "Reward Engine/differential_experiment.py",
+      "bytes": 7715,
+      "sha256": "855b0f728c80fd9bf9747967193f05dc9b2c9e17da29c6c1c9b104ebcc442ddb"
+    },
+    {
+      "path": "Reward Engine/engineering_rank.py",
+      "bytes": 347,
+      "sha256": "9b21cdfebeff5315af3b3b6d45ce5ed5a49f6b1bd2eca54196ab423bea0aaa4c"
+    },
+    {
+      "path": "Reward Engine/outcome_policy.py",
+      "bytes": 2538,
+      "sha256": "df1e14c708f80e1c96e8d4998f86ad0fbcc4c5cfe73554f9b286fe5a60fb5635"
+    },
+    {
+      "path": "Reward Engine/reward_engine.py",
+      "bytes": 29082,
+      "sha256": "83e859c0d16047192482ba5a62ec5e4bf3a83dcf4c89d8074be8f092be84068d"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1182,
+      "sha256": "f7af0ea6eed4887a71dfd487faf2a386d17740ec8a25b4b17704839a8681f544"
+    },
+    {
+      "path": "tests/public_smoke.py",
+      "bytes": 10623,
+      "sha256": "247910edbd83b6e2efd1caed8dccc550195197cf95f0a8120a7d59d450d8ed32"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/adaptive.py",
+      "bytes": 12325,
+      "sha256": "360a5a78e060d0f8c786e3c87ecddbbdcb603557ac168bd74f9ed84685adc0c9"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/advice_claim_guard.py",
+      "bytes": 9108,
+      "sha256": "7742f534e94e1913488cf8b9044ebcce9b95e267cbd949e8f31009a3fbf98575"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/advice_lane.py",
+      "bytes": 3082,
+      "sha256": "771476effe2e721f28690efd5181c7e5f7ef4ed3a0ce64a38dc9f67d17cc32e8"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/advice_resources.py",
+      "bytes": 2057,
+      "sha256": "16fac3338dd249a41188fbeebc12525d26817ef586bd0d0bcecc5e1ddb5c81d3"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/advice_worker.py",
+      "bytes": 7041,
+      "sha256": "3cf7c8d6bbc7c9b3bea81db55ce16402756c5330c45b055cba65a40a42afa8c7"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/api_flow.py",
+      "bytes": 13757,
+      "sha256": "20082d85464009cf1c887c267e207c61c1101faa0027c8a37e8c8d7f3d5a0c71"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/api_referee.py",
+      "bytes": 14786,
+      "sha256": "b9c574814d503f36d60c77a57677108bfdc1bca32676912434a484ee652e0b2e"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/auto_routing.py",
+      "bytes": 9344,
+      "sha256": "7fa840b97f73c16895bc2958651ba4ca411b5e9edbd6dd10e1923466416a2386"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/benign_adapter_candidate.py",
+      "bytes": 13041,
+      "sha256": "e5d064129f93d96d9e71ba94c7b8c2c0d994aed4969913d81a8edd7308cf8063"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/boundary.py",
+      "bytes": 8956,
+      "sha256": "7b1ad58d45663cd297800607e7c15c4968f9b31d45518de018499b446307890e"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/campaign.py",
+      "bytes": 10447,
+      "sha256": "9fc4d73cb5179b07983cefb8f90db2c354f60354af478254f36ed61bc1f97958"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/capacity.py",
+      "bytes": 3603,
+      "sha256": "ff765ca36d1bad40dac90249633938797b5a48b3ea4b79288782bd433e5b73ef"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/chat_evidence.py",
+      "bytes": 8229,
+      "sha256": "b60e6de2f5d62fefe687742a499a3578c96dce25439b2dca1a437b1c8d94d2a0"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/code_factory.py",
+      "bytes": 4999,
+      "sha256": "9485e47270a2efde45e31e5e47c738a16640c679e9732d6a1cfddc8d0fa15ebd"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/code_file_rules.py",
+      "bytes": 2579,
+      "sha256": "7a946c54f867821fa6cdcd4bbc952731f0b181bf87ae080d776ba9085a7e1826"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/code_workspace.py",
+      "bytes": 7504,
+      "sha256": "a2810b49105ff6b9a6474a2ec88122f392345a18d38023a630a028a7e57addfd"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/coding_controls.py",
+      "bytes": 2380,
+      "sha256": "8e663ebf0e8493756f8157aa93369c82f5921e9e1c55e72c955f9f2387b66fcb"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/command_center.py",
+      "bytes": 63167,
+      "sha256": "6e12f3dc821a1a9369b67b9e26352d25cbc89233095b2bf02b157b75e39d1b59"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/compound_preview.py",
+      "bytes": 3686,
+      "sha256": "a9812fe60722a6088946a95a584c1104c0e5d2224eb9a503658b20b151efae58"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/constant_referee.py",
+      "bytes": 4155,
+      "sha256": "35eb04f3bd0c151e53fa249ff8833a13b5d26707e04a1556aa990eacca190549"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/conversation.py",
+      "bytes": 30012,
+      "sha256": "aa7d1024aa111d5426b2c18cde16b18a25f342f099f198700cce2139b27e26cf"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/defensive_report.py",
+      "bytes": 6658,
+      "sha256": "0f50fdc632428f89440f94961fd366ebf6b8f88f57e715f08104bd3a5a2b32e7"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/deliverables.py",
+      "bytes": 5391,
+      "sha256": "84554af2a49ea72e00a3ce6ede598983d6e9ea4f4cf430e4f5c9626cdef77070"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/dialogue_language.py",
+      "bytes": 21730,
+      "sha256": "95fc5daee05177e993edbc7221c464cba901760697fba4c80f0ec5d407fbd271"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/discourse_reference.py",
+      "bytes": 4052,
+      "sha256": "0cff313113b7d19cf9b4b590254e9482b7ef2b74f063b782807ac71145f1f240"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/discovery.py",
+      "bytes": 15308,
+      "sha256": "be2df6d9294a8578c096ddb6cecd9c91ebfd28e6e91715a44453773ec0d2fedf"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/education_dialogue.py",
+      "bytes": 3494,
+      "sha256": "2e7addf3e45f5eca0166296eaf7a9b0f9869f6026bead7a0bce6773db1f1abfa"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/engine.py",
+      "bytes": 27121,
+      "sha256": "aa5a11640fa665a8c1431d1510d24c20498b929cbc30527382a07b40edc4e165"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/engineering.py",
+      "bytes": 10577,
+      "sha256": "bb1dace85237d3e6984cd28a725132d392195eb8bc6f86e8e6184a5e134a329a"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/escalation.py",
+      "bytes": 3643,
+      "sha256": "3b962d56f709046bde28f9bf424b105835b8ce7d7f70eb6d718b4ced0f0e110c"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/evidence_graph.py",
+      "bytes": 6873,
+      "sha256": "646b7b628b83dab54653a6e69e92b4f57edc8147812647ebaf9634e2477efb25"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/femto_trial.py",
+      "bytes": 3283,
+      "sha256": "336d207989fea67199bb3cea252c08307cb26fdaee9a6d6452a0004cdeae1bf0"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/fixture.py",
+      "bytes": 5359,
+      "sha256": "0625db9b61bc9bdb340706d71e9037c5b1f845c07d0880ca86e4da75e098aa06"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/flows.py",
+      "bytes": 18874,
+      "sha256": "44a7f86d30934e6434eb43e62ee7183cf393d2cb85ea7caf376ffdd30f3633f1"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/guided_constants.py",
+      "bytes": 6653,
+      "sha256": "2993b40037703e4581a33131a7a01f667a61175996007b12135c3526f8c1500d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/guided_csv.py",
+      "bytes": 7299,
+      "sha256": "265f822ecfe198211f5a5472f4d501656faf03bff71be68c31d53c4d87d7d910"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/guided_review.py",
+      "bytes": 34616,
+      "sha256": "51229ad1177a371b6532c8aa2f448e9512e63cf040c5b90e7e012d21b75eb40d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/improvement_dialogue.py",
+      "bytes": 9321,
+      "sha256": "6a86aa08fe272c6ecc86f5c03d3af00df660153aaafe4239b7455a652941636a"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/knowledge_review.py",
+      "bytes": 7285,
+      "sha256": "e6cdd455faf9b7f1eba4464ba1c345a770a1e6e04e4f1cc8f3687eb81a9de045"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/knowledge_review_contract.py",
+      "bytes": 3200,
+      "sha256": "822c3f1f0ba464280c339da9542549cfee5ec03e590c4531b03741f6397e0026"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/knowledge_review_referee.py",
+      "bytes": 10196,
+      "sha256": "7424c1827eae969376f30dfa62d1682dd93bf133d892123de92cd36b7b52572c"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/learning.py",
+      "bytes": 12477,
+      "sha256": "9749bb830d267108d538e3437e6d5f9542a8e407639c030fabb08f1dfaf640fd"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/lesson_oracle.py",
+      "bytes": 1542,
+      "sha256": "d8d419f502468133efdbfc34cebb66ae454de9619cc3e612f83d0c880631b3b7"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/lesson_review.py",
+      "bytes": 5498,
+      "sha256": "a03424182513ed3cd40d51dbb206ed8309794d7d5cbb64f9af5a34c37e11a38f"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/local_runtime.py",
+      "bytes": 12268,
+      "sha256": "f7efc975d2075313dc3903353dce6163c26bda4ea5dfaf4105117be6bd74d48a"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_actions.py",
+      "bytes": 9290,
+      "sha256": "4bd7709de45bb0b12dcf9901dfec3f8b819d9185633ec0a7acd6fafeae3a29e0"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_bench.py",
+      "bytes": 5366,
+      "sha256": "dd12a7e7aaebc3c9d6e86a9f25d8de7ae78d96a6f1c1e873988ebb8012262146"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_challenge.py",
+      "bytes": 5468,
+      "sha256": "d6aa3bf253bf37d1acd0a21e40fd647965d3b9bb6e26684fe058495084da4e4f"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_freeze.py",
+      "bytes": 5093,
+      "sha256": "5682843fcfeb679ddc1047cdef3e5fcc1b14d4d9f129a04f37398207454422d6"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_intake.py",
+      "bytes": 4806,
+      "sha256": "f77b5a1bb51cd9dad49557c9ea0f4a00d520e2e73fbae55bb4c040e1530f9f48"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_review.py",
+      "bytes": 4758,
+      "sha256": "52241a30aac54ed7f6efb51c482cb01c1c0e238bccf2712a39d2b47b22f8b89d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/mission_status.py",
+      "bytes": 5938,
+      "sha256": "bb113f2464698e3c7dc1bb67bc2cad4e8967abd296a1a74872bb1cce75cdc9f3"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/numeric_intake.py",
+      "bytes": 2614,
+      "sha256": "d36bff65c2520adf10ad713e890a69e92487232e9a7499ac6ff92dc37079223d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/open_center.py",
+      "bytes": 2585,
+      "sha256": "978cffeeb660ec48c7c7eca739ff2a68474b9859fa9182c1384fb06cd1852d40"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations.py",
+      "bytes": 9336,
+      "sha256": "9ada9a0c3a4be6861d92c67800606b117afcee6fc8e2afa107ed9672d7efbf90"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_actions.py",
+      "bytes": 6839,
+      "sha256": "94e44ecde3636d2a828950ce77479571632268e53b08dd2f1c465b7790cd9a1e"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_center.py",
+      "bytes": 6009,
+      "sha256": "8cc2c3b76c7d66f057e27a21869c599a415a58a1d5f1515ddf9f340587c936b5"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_data.py",
+      "bytes": 7338,
+      "sha256": "e6e22f3d3889fa7e4cfb5c8b9321909b341a03e71fceff172c5d2f65cf88b765"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_review.py",
+      "bytes": 6048,
+      "sha256": "4b58fa2b439e8c2007964e5538952b64ee64c974421932eee0fc27bf971ab2eb"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_shift.py",
+      "bytes": 10012,
+      "sha256": "fa34611f2ee1c58c3d49b90b7c59bd3910f5071d69228d8ad921bba03cc1e16b"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/operations_tools.py",
+      "bytes": 5693,
+      "sha256": "f015be816413535eccf2dfa401b7f49c39a8922535ac75cfd197f7164287d3bd"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/opportunity_feed.py",
+      "bytes": 256,
+      "sha256": "a5ce4609ebfee095225ffaf26cb9dee2b3543b7e99e20e8429cd45f9bed82ad9"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/ordinary_advice_output.py",
+      "bytes": 6087,
+      "sha256": "58c07bfc55ff639d719de65df371f562df0c6f7df44ee70419fc4cf0e09300a6"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/ordinary_advice_prompt.py",
+      "bytes": 4610,
+      "sha256": "4785d28a28f43ab1ab01178e5597ecdcd31b4ae13bb477be04e3582b0feb0bf6"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/pilot_evidence.py",
+      "bytes": 6123,
+      "sha256": "cf435e70d0b3b1c9e1c6df63c64ba9ed8b5d57ec5f45bb5c94b2ef7db5c7bee2"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/planner.py",
+      "bytes": 12118,
+      "sha256": "9ef91be8f925c2bf64a839d9e404b020bfa78aa029d7f3356b736e8d43f3e383"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/portfolio_checks.py",
+      "bytes": 4019,
+      "sha256": "c3994400986f72395909b422a854cb2e16c845c4ca238419b4ec0aec527f15bc"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/project_operations.py",
+      "bytes": 14212,
+      "sha256": "1e18cb37fdf6f0b4b19249908f19fd515b13f246545e4cbfd5d16aeee4609bcc"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/project_review.py",
+      "bytes": 21001,
+      "sha256": "03b44aec47f8596ae803d3ee5894a4379999c14d406abb094395ba4bdf442c3b"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/project_study.py",
+      "bytes": 13114,
+      "sha256": "682d9e93bbb9d640925237507753db05b95959ccd4419bdb0003844350244799"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/project_version_guard.py",
+      "bytes": 1845,
+      "sha256": "725ef5eaf37e40b614b06cdfde9bb97a8bca28efda7474701792aa621e3b361d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/proposal_guard.py",
+      "bytes": 3096,
+      "sha256": "929858620d849092e025b501480a539ba932fffd530ffac22cece482eec814c3"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/pytest.ini",
+      "bytes": 40,
+      "sha256": "343aea5da27335422fdcd4efa63d1040b0d8537873fe6e6c3419ea9cb628bfcb"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/quantitative_intake.py",
+      "bytes": 14800,
+      "sha256": "1c60263a2a3b3adc3b94c3287758d66e43b8f4038de9ce5cc28b9359a9012cd6"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/record_experience.py",
+      "bytes": 5315,
+      "sha256": "e37ed8446bbe4dc597e7fcd95736ac1b5bc8c22ba5edd453d4df81fb79dc59ea"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/record_flow.py",
+      "bytes": 11982,
+      "sha256": "fb6f3af88be5664ee6bfbfc040ebf89a6debe9d1ec54d6f10d17ad2d60e7a785"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/repair_routing.py",
+      "bytes": 2263,
+      "sha256": "2f2648559fdc13978544d593e2b077fbd28b190f07e89c8bf18c1aeb3a1983f3"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/repo_intake.py",
+      "bytes": 17124,
+      "sha256": "09379e87e05056e80516e4bb256dca8aa34e72b7e63949ce9009de11ae239a2e"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/repository_admission.py",
+      "bytes": 28163,
+      "sha256": "6c621bb7393ce5d76b75701e394a0f50685aa11fa0ab397b1aeea7dce1708791"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/repository_flow.py",
+      "bytes": 15740,
+      "sha256": "d1013f58a326a8f02838cee7e6fa02ccaca43592350f64c100825b233a4c9f49"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/research_review.py",
+      "bytes": 5412,
+      "sha256": "1a99f7b9c377e53dd91d896ea6a1b8e03e9f3cd91d0c770d1a48d3c9c4c1fa01"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/resources.py",
+      "bytes": 2587,
+      "sha256": "dce3147f97ca1178b482e312d4418766845c93cf83b4b1665a676903cfb1e159"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/result_shelf.py",
+      "bytes": 12104,
+      "sha256": "244dc47137e87c3c3c541b20b3305846218f0d0873b27159ae149062d6c56187"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/review_file.py",
+      "bytes": 7663,
+      "sha256": "44ebb630226089ecd9c6803ee9ca33765d8d1ac6bf390c0711f15c528abfad2e"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/routing_lab.py",
+      "bytes": 5861,
+      "sha256": "379421669310fc4815bef4f5d746fbc3a6a9b29719c1212eca20e95946a48dc2"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/schema.sql",
+      "bytes": 2578,
+      "sha256": "7fdea34998a4403185de3d9c8557ab0bdea871ec62dfc6523d2ec633bcf2c749"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/selected_input.py",
+      "bytes": 15960,
+      "sha256": "46fbeb5cf91668a7bca99a685afbfd45844f04ec3a5eba7540e1431563d9a57b"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/selected_knowledge.py",
+      "bytes": 7793,
+      "sha256": "fa19cff0327ac1cc4ac52cc1d96b3b40c26a38cdd2b8db558f80429cc119c140"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/selected_language.py",
+      "bytes": 13375,
+      "sha256": "6f31b2494663cfdec4e447119eb634be29cc36c368364a6f0750e6231117cf11"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/selected_member_study.py",
+      "bytes": 4142,
+      "sha256": "c64d6618088ad4f84bed5d60fba3ea898aee8b0a6a25091297bdc06bb0d0fd3d"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/selected_members.py",
+      "bytes": 11032,
+      "sha256": "55868d94c84c1ea9c29a5f5edde2e3c7d25cd37b632ab875ecc3db761222dc31"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/semantic_admission.py",
+      "bytes": 7103,
+      "sha256": "f0294065793a707e837abebf2804969fd34bc7f92d7344c74e4187b2407830a1"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/semantic_bridge.py",
+      "bytes": 12187,
+      "sha256": "2036842a0d7a6d34ab5c5fc551ca4448f3f7ec36acf9328a373616038d5abf97"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/semantic_context.py",
+      "bytes": 11200,
+      "sha256": "674db9884cc88e98e763f3332de2328827bf73407709756fe941042a9901c712"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/server.py",
+      "bytes": 4607,
+      "sha256": "ab320204f92a2ed9f45b2079c76aa9f3cb80a3ae1024ff79b66594bb1f475774"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/study_records.py",
+      "bytes": 6514,
+      "sha256": "4e4005b58c2fccd02af7ff7cdd091cf4ea3ae02f9b7bd38c75aeb0ec8ff9bb10"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/study_referee.py",
+      "bytes": 5026,
+      "sha256": "7bcdbfcc2364212116077b0d7e09fbf0144027c9f80b0465e8f76cbaec48b1bb"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/system_one.py",
+      "bytes": 5007,
+      "sha256": "e176f99a707a424a1cf59b067e3072493196125b6c9fed674ab15d2478836dfb"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/task_model_advisory.py",
+      "bytes": 9682,
+      "sha256": "0904f9f85deb5dd02abc1cf079d99263ece58f379683ae5bd85448d3eb1b629f"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/task_model_shadow_compare.py",
+      "bytes": 21381,
+      "sha256": "b4f40eac5a4ba431ce138fec62b839e5be0642fccfbb9d5db4d942beb22fe39f"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/team_profiles.py",
+      "bytes": 3464,
+      "sha256": "961c425e8d68720f0cba9105e3c1f30aee23ce2419b404f48abde70250660cd8"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/team_review_tools.py",
+      "bytes": 1445,
+      "sha256": "253bc5fcbfeb5b0e81dd9154f21634381a6f38b2993edf7737a29ddb5a046e22"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/timing_review.py",
+      "bytes": 5886,
+      "sha256": "4b60faf0f7d71b013cb25dd47a963e246ff83e31b845e79eed44b6a2c24ffade"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/transfer_student.py",
+      "bytes": 1296,
+      "sha256": "682741593a62bdff000a0c3d5aea04173b35e072d8aa56eb5e599dfff5134967"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/unattended.py",
+      "bytes": 9543,
+      "sha256": "98f82924bb80739d230b4e81671dff343f7c69ec85c1e8e2472ddd57145b6661"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/web/center.css",
+      "bytes": 14606,
+      "sha256": "5e6682b064db0d5812663f1072babc2381e416831755f3653d960d2e08ae40f0"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/web/center.html",
+      "bytes": 5829,
+      "sha256": "d5bce6abf876eeffe302eb5b09bcff343747412f3ca28e394758d864e57fda73"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/web/center.js",
+      "bytes": 63313,
+      "sha256": "6c1d6d008575bc95b24cab5edbb1ce3acd087d297b78f123a788519057c2f8ba"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/work_compiler.py",
+      "bytes": 20407,
+      "sha256": "b702fe234c12f2e9b79569e3e6f43d4282771968a6cec2bbd3fbe75c621b2ca5"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/working_copy.py",
+      "bytes": 19869,
+      "sha256": "8d9b4e03e18367299bc961c2f08231ed76216aae8271b9bdab85e740664608f7"
+    },
+    {
+      "path": "Valence Shell Orchestrator/valence_v1/x_chat_evidence.py",
+      "bytes": 3998,
+      "sha256": "d1a5d145fb9118cee1b0c13671cea2145dfd87f364297301907d62354aa3fe55"
+    }
+  ]
+}

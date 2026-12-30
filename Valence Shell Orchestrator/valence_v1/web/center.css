@@ -1,0 +1,141 @@
+*{box-sizing:border-box}body{color:#e9edf6;background:#10131a;font:15px/1.55 "Segoe UI",sans-serif;margin:0;display:grid;grid-template-columns:285px 1fr;height:100dvh}
+aside,main{min-width:0;min-height:0}aside{background:#171c26;border-right:1px solid #303541;padding:22px;overflow:auto}main{display:grid;grid-template-rows:auto 1fr auto}
+header{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px}aside header{margin:0 0 22px;font-size:22px}b{font-size:30px;color:#76d9c7}main header{justify-content:space-between;padding:22px 5%;border-bottom:1px solid #272d37}
+button,select,input,a{display:inline-block;background:#212937;border:1px solid #343d50;padding:9px 13px;color:inherit;font:inherit;border-radius:9px;text-decoration:none;cursor:pointer}
+button:hover,a:hover{border-color:#75cfbe}button:disabled{opacity:.6}aside button,aside a{display:block;text-align:left;width:100%;margin:7px 0;font-size:14px;overflow-wrap:anywhere}
+h3,small{font-size:12px;font-weight:500;color:#81d7c7;letter-spacing:.04em}h3{text-transform:uppercase;margin-top:34px}h2{font-size:25px;letter-spacing:-.02em}
+#thread,footer{width:min(840px,92%);margin:auto}#thread{overflow:auto;height:100%;padding:24px 4px}#thread:empty:before{display:block;content:"What should we work on?";font-size:clamp(24px,3vw,36px);font-weight:600;margin-top:18vh;letter-spacing:-.035em}
+article{white-space:pre-wrap;overflow-wrap:anywhere;margin:16px 0;padding:8px 0}article.user{background:#222f44;border-radius:16px;margin-left:auto;padding:14px 19px;width:fit-content;max-width:85%}
+article.assistant:before{content:"◇  Valence";display:block;color:#81d7c7;font-weight:600;margin-bottom:7px}article button,article small{display:block;margin:12px 0}
+.row,form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}form{padding:14px;margin:12px 0;border-radius:16px;border:1px solid #43516b;background:#1b222f}
+textarea{background:transparent;resize:vertical;border:none;font:inherit;color:inherit;flex:1;min-width:140px;padding:6px}.primary{background:#84dfcb;color:#09211b;font-weight:600}
+footer{padding:12px 0 22px}label,summary,p,#quick button{font-size:13px;color:#b4c1d5}summary{cursor:pointer}select,input{margin:8px;max-width:180px}#error{color:#ffbba9}
+dialog{background:#171c26;color:inherit;border:1px solid #414c62;border-radius:18px;width:min(830px,94%);padding:28px}dialog::backdrop{background:#060911ad}
+#close{float:right}pre{background:#10141c;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;border-radius:7px;font-size:13px}#view button{margin:5px}#view summary{padding:8px}
+@media(max-width:760px){body{display:flex;flex-direction:column}aside{max-height:24vh;padding:10px}aside header,aside h3{display:none}aside button,aside a{display:inline-block;width:auto;margin:2px}main{flex:1}main header{padding:10px 4%}#quick{display:none}}
+
+body{background:radial-gradient(ellipse at 65% 5%,#15202b,transparent 52%),#10131a}
+#thread:empty:after{content:"Describe your goal or pick a workflow below. You can review each step before it starts.";display:block;color:#a3afbd;margin:10px 0;font-size:15px}
+#thread,aside{scrollbar-width:thin;scrollbar-color:#394451 transparent}
+#thread article details{white-space:normal;margin-top:12px}#thread pre{max-height:250px;overflow:auto}
+#jobs button[data-status=review]{border-left:3px solid #84dfcb}
+#jobs button[data-status=held] small,#jobs button[data-status=pressure] small{color:#efbc87}
+#jobs button[data-status=queued]{border-left:3px solid #8eb7fb}
+#jobs button{display:block;max-height:105px;overflow:auto}
+#jobs button small{display:block}
+#view h3{margin-top:20px}#view p{overflow-wrap:anywhere}
+footer{max-height:54vh;overflow:auto}
+.presets select{max-width:220px;padding:5px}#hint{letter-spacing:0}
+form:focus-within{border-color:#84dfcb}textarea:focus{outline:none}
+@media(max-width:760px){.presets select{max-width:184px}#thread:empty:before{margin-top:5vh}#thread:empty:after{font-size:13px}#status{font-size:11px}}
+
+.flowstep{margin:12px 0;border:1px solid #334454;border-left:3px solid #81d7c7;border-radius:10px;padding:10px 16px;background:#1b2330}
+.flowstep select{max-width:100%;margin:5px}.flowstep input{accent-color:#81d7c7}
+.flowstep .row{margin:6px 0}.flowstep small{display:inline-block;margin-right:12px}
+#view .flowstep input[type=checkbox]{vertical-align:middle}
+#context{display:block;max-width:45vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mode{margin:0;max-width:85px}#modeHelp{color:#b3c1d6;letter-spacing:0}
+.canvas{display:flex;flex-wrap:wrap;background:radial-gradient(#344355 1px,transparent 1px) 0 0/14px 14px #101721;padding:14px;border-radius:12px}
+.canvas button{font-size:13px;border-color:#47688a}.canvas [data-gate=passed]{border-color:#7de4c2}
+#view textarea{display:block;width:100%;border:1px solid #637f9c;min-height:95px}
+:focus-visible{outline:2px solid #8be9cd;outline-offset:3px}
+@media(max-width:600px){form{padding:8px;gap:5px}#ask textarea{min-width:110px}#ask button{padding:8px}dialog{padding:14px}#thread:empty:before{margin-top:3vh}#status{max-width:35vw}}
+
+#ruleForm{display:grid;grid-template-columns:1fr;gap:10px}
+#ruleForm label{min-width:0}
+#ruleForm input,#ruleForm select{display:block;margin:5px 0;width:100%;max-width:100%;cursor:text}
+#ruleForm select{cursor:pointer}
+#ruleForm [role=alert]{color:#ffc897;margin:0}
+.recordLane{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.recordLane div{background:#202f3c;border-radius:9px;padding:13px;border-top:2px solid #81d7c7}
+.recordLane small{display:block;letter-spacing:0;margin-top:4px}
+.studySummary:not(:empty){margin-top:15px;background:#101823;padding:12px 14px;border-left:3px solid #84dfcb;font-size:14px}
+.studySummary p{margin:4px 0 0}
+.recordExample{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;margin:6px 0}
+.recordExample span{color:#bfccdf;font-size:13px;overflow-wrap:anywhere}
+@media(max-width:600px){.recordLane{grid-template-columns:1fr 1fr}.recordLane div{padding:8px;font-size:13px}
+.recordExample{grid-template-columns:115px 1fr;gap:5px}.recordExample button{padding:7px;font-size:13px}}
+:focus-visible{outline:2px solid #82ebd4;outline-offset:3px}
+
+/* Chat-first shell: old capability panels remain in dialogs, not in the conversation. */
+:root{color-scheme:dark;--shell:#15171c;--side:#1c1e23;--panel:#23262c;--line:#373a42;--ink:#f0efeb;--muted:#adadb0;--accent:#a7ddc9}
+body{background:var(--shell);color:var(--ink);grid-template-columns:248px minmax(0,1fr);font:15px/1.6 "Segoe UI",system-ui,sans-serif}
+aside{background:var(--side);border-color:var(--line);padding:18px 14px}
+.brand{gap:10px!important;margin:0 0 24px!important;font-size:20px!important}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#a7ddc9;color:#192923;font-weight:800}.brand small{display:block;font-weight:400;letter-spacing:0;color:var(--muted)}
+aside button,aside a{border-color:transparent;background:transparent;margin:3px 0;border-radius:8px;padding:9px 10px}
+aside button:hover,aside a:hover{background:#292d33}aside .current-chat{background:#32383c;border-color:#46524f;font-weight:600;color:#e5f3ed}
+.side-section{margin:20px 0}.side-section h3{color:var(--muted);margin:0 0 7px}.side-note{margin:20px 10px;color:var(--muted);font-size:12px}
+.advanced{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}.advanced summary{font-weight:600;padding:4px 10px}
+#jobs button{border-radius:8px;white-space:normal;max-height:80px;font-size:13px}#jobs small{font-size:11px;letter-spacing:0}
+main{min-height:0;grid-template-rows:auto minmax(0,1fr) auto;background:var(--shell)}
+main header{padding:16px 4%;border-color:var(--line);font-size:16px}.top-title{display:flex;gap:8px;align-items:center}#toggleSidebar{display:none}#context{font:12px/1.4 "Segoe UI",sans-serif;color:var(--muted);max-width:42vw}#status{border:1px solid var(--line);padding:5px 11px;border-radius:999px;color:#a7ddc9;letter-spacing:0;text-align:center;font-size:12px;white-space:normal}
+#thread,footer{width:min(800px,90%);margin:0 auto}#thread{padding:32px 4px 22px;scrollbar-width:thin}
+#thread:empty:before{content:"What can we work on?";font:600 clamp(26px,4vw,38px)/1.2 "Segoe UI",sans-serif;margin:20vh 0 8px;letter-spacing:-.04em;text-align:center}
+#thread:empty:after{content:"Describe your goal. Valence will prepare local work for review before it starts.";color:var(--muted);text-align:center;font-size:14px}
+article.user{background:#2d3239;border:1px solid #3f454d;color:var(--ink);font-size:15px;border-radius:17px 17px 5px 17px}
+article.assistant{padding:12px 0 18px;line-height:1.75}article.assistant:before{content:"Valence";color:var(--accent);font:600 13px/1.5 "Segoe UI",sans-serif;letter-spacing:.01em}
+article .route-card{display:block;background:#23282c;border:1px solid #3a4545;border-radius:10px;padding:8px 12px;max-width:100%;font-size:13px}
+article .route-card summary{color:var(--accent)}article .route-card p{margin:8px 0}
+.job-panel{margin:14px 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;white-space:normal}
+.job-panel small{margin:2px 0;letter-spacing:0;color:var(--muted)}.job-panel button{margin:8px 0 0}
+footer{padding:9px 0 17px;overflow:auto;max-height:45vh}
+#quick{display:none}#ask{display:grid;gap:7px;margin:4px 0 7px;padding:10px 13px 9px;background:var(--panel);border:1px solid #555963;border-radius:17px}
+#ask textarea{width:100%;min-width:0;min-height:50px;max-height:18vh;resize:vertical;padding:5px 5px 0;font-size:15px}
+.composer-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.composer-spacer{flex:1}.model-label{display:flex;align-items:center;gap:4px;color:var(--muted);font-size:12px}
+#model,#mode{margin:0;max-width:180px;font-size:12px;padding:7px;background:#292d32;border:1px solid var(--line)}
+#send{font-size:13px;white-space:nowrap;padding:8px 14px;border-radius:9px}.primary{background:var(--accent);color:#12251f;border-color:transparent}
+footer details{margin:4px 0}footer summary{font-size:12px;color:var(--muted)}
+details[open]>summary{color:var(--accent)}dialog{background:#21242a;border-color:#43474f;max-height:92dvh;overflow:auto}dialog button,dialog select,dialog input{background:#2c3038;border-color:#41464e}dialog .primary{background:var(--accent);color:#12251f}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:100dvh}
+ aside{display:none;position:fixed;z-index:20;top:0;bottom:0;left:0;width:min(300px,85vw);max-height:none;padding:18px 14px;box-shadow:12px 0 40px #0008;overflow:auto}
+ aside.mobile-open{display:block}aside header,aside h3{display:flex}aside button,aside a{display:block;width:100%;margin:3px 0}
+ main{display:grid;grid-template-rows:auto minmax(0,1fr) auto;min-height:0;height:100dvh}#toggleSidebar{display:inline-block;padding:4px 10px;line-height:1.6;background:transparent;border-color:var(--line)}
+ main header{padding:10px 4%}#thread,footer{width:92%}#thread{padding:14px 2px}#thread:empty:before{margin:14vh 0 8px}
+ #context{max-width:40vw}#status{max-width:35vw;font-size:11px}
+ #ask{padding:9px;gap:5px}#model{max-width:122px}.model-label{gap:3px}.composer-actions{gap:5px}
+ #send{padding:7px 10px}footer{max-height:45vh;padding-bottom:10px}
+}
+
+.job-panel strong,.job-panel small,.job-panel button{display:block}
+@media(max-width:760px){.model-label{font-size:0}.model-label select{font-size:12px}#model{max-width:108px}.composer-spacer{min-width:0}#send{margin-left:auto}}
+
+.inline-result{border-left:3px solid var(--accent)}
+.inline-result h3{font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink);margin:9px 0}
+.result-body p{margin:6px 0;color:var(--ink);font-size:14px;overflow-wrap:anywhere}
+.result-table{width:100%;border-collapse:collapse;font-size:14px;margin:9px 0;table-layout:auto;overflow-wrap:anywhere}
+.result-table th,.result-table td{border-bottom:1px solid var(--line);padding:5px 9px;text-align:left}
+
+#conversations{max-height:29vh;overflow:auto;margin:6px 0 14px}
+#conversations button{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;display:block;width:100%;text-align:left}
+#conversations [aria-current]{background:#2c3e3b;color:var(--accent)}
+article.assistant[data-kind]:before{content:"Valence  /  " attr(data-kind);display:block;margin-bottom:5px}
+article.assistant[data-kind="Held"]:before,article.assistant[data-kind="Needs detail"]:before{color:#efc38c}
+article summary{overflow-wrap:anywhere}
+article pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:38vh;overflow:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.composer-help{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.composer-help button{background:transparent;border:0;padding:2px 0;color:var(--accent);font-size:12px}.composer-help small{color:var(--muted);font-size:11px;letter-spacing:0;flex:1;min-width:110px}
+.chat-options{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chat-options button{margin:0;font-size:13px;padding:7px 10px}.next-step{color:var(--muted);font-size:13px}.job-panel p{margin:5px 0}
+
+.chat-location{min-width:0;display:grid;gap:5px}
+.chat-location-actions,.location-choices{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.chat-location button{font-size:12px;padding:5px 8px;margin:0}
+.location-chip{display:flex;align-items:center;gap:7px;max-width:100%;min-width:0;padding:3px 5px 3px 9px;border:1px solid var(--line);border-radius:9px;background:#30353c}
+#locationLabel{font-size:12px;overflow-wrap:anywhere;min-width:0}
+#locationNotice{color:var(--muted);font-size:11px;letter-spacing:0;overflow-wrap:anywhere}
+@media(max-width:760px){.chat-location button{padding:5px 7px}.location-chip{max-width:100%}}
+
+.project-review{overflow-wrap:anywhere;min-width:0}
+.project-review pre{white-space:pre-wrap;max-height:22rem;overflow:auto}
+.project-review small{display:block;margin:.45rem 0}
+#projectAction{max-width:100%;font-size:.85rem}
+#workspace{max-width:min(42vw,14rem)}
+
+.study-table { overflow-x:auto; margin: .5rem 0; }
+.study-table table { border-collapse:collapse; width:100%; }
+.study-table th,.study-table td { text-align:left; padding:.45rem; border-bottom:1px solid currentColor; white-space:pre-wrap; overflow-wrap:anywhere; unicode-bidi:plaintext; }
+.study-table td:nth-child(2) { font-variant-numeric:tabular-nums; }
+.study-copy { user-select:text; white-space:pre; max-height:18rem; overflow:auto; }
+#savedArtifact { max-width:100%; }
