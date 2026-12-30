@@ -1,4 +1,14 @@
-# Valence — local-only source distribution
+# Valence
+
+**Local work, independently checked.**
+
+Valence turns bounded requests into local, reviewable work: select the exact source, inspect the proposed scope, approve the read, and get a result with evidence you can check. It is designed for people who want dependable file and data workflows without sending their documents to a cloud service.
+
+- **One conversation:** work with approved documents, CSV files and reviewed local jobs.
+- **Evidence before action:** exact source scope, explicit approvals, independent checks and cited results.
+- **Runs without a model:** the current public distribution uses deterministic CPU tools. No API key or GPU is required.
+
+[Get started](#start-on-windows) · [Try a complete synthetic review](#try-a-synthetic-review) · [Privacy and files](#privacy-and-files)
 
 Valence is a local-first work orchestration system. This source distribution retains the original Command Center interface and the foreground, source-bound review workflows from Build 26, along with the reviewed Goal, Capability, Reward, Coding and orchestration source modules required by that interface. It is a clean public distribution, not a copy of any operator's installation or private repository history.
 
@@ -21,6 +31,14 @@ python -B "Valence Shell Orchestrator/valence_v1/open_center.py" --workspace "C:
 ```
 
 Replace the example path with a specific ordinary owned folder on your local fixed drive. Do not approve your home folder, drive root, system directory or credential storage. The setup registers metadata-selection scope only; selecting an item does not authorize reading or modifying it. Existing workspace mappings are not silently replaced. Later content reads require the existing exact plan and native consent controls.
+
+## Try a synthetic review
+
+Start with [First Review](examples/first-review/README.md), a fictional workshop manual and two small CSV files. The walkthrough shows how to select the exact input files, approve a read, and obtain independently checkable results: a cited inspection interval of **30 days** and an inventory total of **15.75**. No real documents, model, API key or source modification are needed.
+
+![Illustrated walkthrough of a verified synthetic document lookup](https://github.com/Kyler-d06/Valence/releases/download/public-launch/Valence-verified-local-lookup.png)
+
+[Watch the 54-second silent walkthrough (MP4)](https://github.com/Kyler-d06/Valence/releases/download/public-launch/Valence-54s-walkthrough.mp4). This illustration reflects an actual verified synthetic lookup tested with mocked native consent; it is not a live screen recording.
 
 ## What works in this distribution
 

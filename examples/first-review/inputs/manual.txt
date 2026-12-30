@@ -1,0 +1,4 @@
+Harbor Workshop — sample manual
+Revision: 2
+Inspection interval: 30 days
+Return bin: Blue

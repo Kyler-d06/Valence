@@ -336,13 +336,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6402,
-      "sha256": "106314ad12ec598477903249c328be6a837654da05475497ba445359cdb0fe03"
-    },
-    {
-      "path": "requirements.txt",
-      "bytes": 188,
-      "sha256": "6c2d1f71a631bcf9ada17a85be42151c42d8104baee7cb807daeab7c0bb93b82"
+      "bytes": 8026,
+      "sha256": "6800d932236ff21f2ea6dca2b5a7b3a7349e6faf9abb3278f330ab73996ffef0"
     },
     {
       "path": "Reward Engine/capability_catalog.py",
@@ -373,11 +368,6 @@
       "path": "SECURITY.md",
       "bytes": 1182,
       "sha256": "f7af0ea6eed4887a71dfd487faf2a386d17740ec8a25b4b17704839a8681f544"
-    },
-    {
-      "path": "tests/public_smoke.py",
-      "bytes": 10623,
-      "sha256": "247910edbd83b6e2efd1caed8dccc550195197cf95f0a8120a7d59d450d8ed32"
     },
     {
       "path": "Valence Shell Orchestrator/valence_v1/adaptive.py",
@@ -933,6 +923,36 @@
       "path": "Valence Shell Orchestrator/valence_v1/x_chat_evidence.py",
       "bytes": 3998,
       "sha256": "d1a5d145fb9118cee1b0c13671cea2145dfd87f364297301907d62354aa3fe55"
+    },
+    {
+      "path": "examples/first-review/README.md",
+      "bytes": 3802,
+      "sha256": "bdb13a9922c1c2f58c5360c3ee0d60d0bbad5b466376907b4f41a187ac73f52d"
+    },
+    {
+      "path": "examples/first-review/inputs/manual.txt",
+      "bytes": 92,
+      "sha256": "14b1f4e69d3de826e609fed0755fa53e23371ac29b4aa3e4e6d167c71a6c6fbd"
+    },
+    {
+      "path": "examples/first-review/inputs/prices.csv",
+      "bytes": 48,
+      "sha256": "7682794bf0d3d8e4bc0949c7694af71b466e4b9dc96f318d249f1339b29610b8"
+    },
+    {
+      "path": "examples/first-review/inputs/stock.csv",
+      "bytes": 38,
+      "sha256": "ce037ed08c070be2a75c9828f51e5e05b723d234c0602188e736a761d0ee5e93"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 188,
+      "sha256": "6c2d1f71a631bcf9ada17a85be42151c42d8104baee7cb807daeab7c0bb93b82"
+    },
+    {
+      "path": "tests/public_smoke.py",
+      "bytes": 10623,
+      "sha256": "247910edbd83b6e2efd1caed8dccc550195197cf95f0a8120a7d59d450d8ed32"
     }
   ]
 }
